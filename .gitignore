@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.exe
+*.o
+
+# Compiled MPI executables
+mpi/q1a_chain
+mpi/q1b_ring
+mpi/q1c_alltoall
+mpi/q2a_scatter_reduce
+mpi/q2b_prime_counter
+mpi/q2c_matvec
